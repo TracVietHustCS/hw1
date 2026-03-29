@@ -1,0 +1,253 @@
+
+==============================================================
+  TASK A – Dictionary Attack (Plaintext)
+==============================================================
+
+[Test 1] Target = 'password'  (near top of list)
+[+] Password FOUND: 'password'  |  attempts=1  |  time=0.0002s
+
+[Test 2] Target = 'dragon'
+[+] Password FOUND: 'dragon'  |  attempts=7  |  time=0.0001s
+
+[Test 3] Target = 'abc123'
+[+] Password FOUND: 'abc123'  |  attempts=14  |  time=0.0001s
+
+[Test 4] Target = 'notinlist'  (not in dictionary)
+[-] Password NOT found.  |  attempts=10,000  |  time=0.0017s
+
+==============================================================
+  TASK B – Brute-Force Attack (Plaintext)
+==============================================================
+
+==============================================================
+  TASK B – Brute-Force Attack (Plaintext)
+==============================================================
+
+[Test 1] Target = 'a'  (length 1)
+[*] Brute-force started | charset=36 chars | max_len=2
+[*] Trying length 1 …
+[+] Password FOUND: 'a'  |  attempts=1  |  time=0.0000s  |  35,587/s
+
+[Test 2] Target = 'z9'  (length 2)
+[*] Brute-force started | charset=36 chars | max_len=3
+[*] Trying length 1 …
+[*] Trying length 2 …
+[+] Password FOUND: 'z9'  |  attempts=972  |  time=0.0002s  |  4,189,655/s
+
+[Test 3] Target = 'abc'  (length 3, lowercase)
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[+] Password FOUND: 'abc'  |  attempts=1,371  |  time=0.0003s  |  4,244,582/s
+
+[Test 4] Target = 'ab1'  (length 3, alphanumeric)
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[+] Password FOUND: 'ab1'  |  attempts=1,396  |  time=0.0003s  |  4,315,301/s
+
+[Test 5] Target = 'zzzz'  (worst case length 4)
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[*] Trying length 4 …
+[+] Password FOUND: 'zzzz'  |  attempts=1,247,714  |  time=0.3849s  |  3,241,951/s
+
+==============================================================
+  TASK C – Performance Benchmark (5 Passwords)
+==============================================================
+
+==============================================================
+  TASK C – Performance Benchmark (5 Passwords)
+==============================================================
+
+Password     Note                           Method                 Found     Attempts   Time(s)
+------------------------------------------------------------------------------------------------
+[+] Password FOUND: 'password'  |  attempts=1  |  time=0.0002s
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[*] Trying length 4 …
+[-] Password NOT found within max_length=4.  |  attempts=1,727,604  |  time=0.5785s
+password     common dictionary word         Dictionary             True             1    0.0002
+                                            Brute-Force            False    1,727,604    0.5785
+------------------------------------------------------------------------------------------------
+[-] Password NOT found.  |  attempts=10,000  |  time=0.0029s
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[+] Password FOUND: 'abc'  |  attempts=1,371  |  time=0.0005s  |  2,617,911/s
+abc          short alphabetic               Dictionary             False       10,000    0.0029
+                                            Brute-Force            True         1,371    0.0005
+------------------------------------------------------------------------------------------------
+[+] Password FOUND: 'dragon'  |  attempts=7  |  time=0.0002s
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[*] Trying length 4 …
+[-] Password NOT found within max_length=4.  |  attempts=1,727,604  |  time=0.6015s
+dragon       dictionary word, rank #7       Dictionary             True             7    0.0002
+                                            Brute-Force            False    1,727,604    0.6015
+------------------------------------------------------------------------------------------------
+[+] Password FOUND: 'qwerty'  |  attempts=5  |  time=0.0002s
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[*] Trying length 4 …
+[-] Password NOT found within max_length=4.  |  attempts=1,727,604  |  time=0.6433s
+qwerty       dictionary word, rank #5       Dictionary             True             5    0.0002
+                                            Brute-Force            False    1,727,604    0.6433
+------------------------------------------------------------------------------------------------
+[-] Password NOT found.  |  attempts=10,000  |  time=0.0034s
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[+] Password FOUND: 'zz9'  |  attempts=34,668  |  time=0.0160s  |  2,172,344/s
+zz9          not in dict, short brute       Dictionary             False       10,000    0.0034
+                                            Brute-Force            True        34,668    0.0160
+------------------------------------------------------------------------------------------------
+
+==============================================================
+  TASK D – Module 1: Secure Password Generator
+==============================================================
+
+==============================================================
+  TASK D – Module 1: Secure Password Generator
+==============================================================
+
+Length   Generated Password             Validation
+--------------------------------------------------------
+8        7!Ulj_%j                       SECURE
+12       _ui92yExP*Z4                   SECURE
+16       xha2dZqhkT1KllA)               SECURE
+20       9L&M3x%FDcPG$EDvUi%O           SECURE
+
+==============================================================
+  TASK D – Module 2: Password Validator
+==============================================================
+
+==============================================================
+  TASK D – Module 2: Password Validator
+==============================================================
+
+  [< 8 chars]
+  Password : 'hi7!'
+  Result   : INSECURE
+    • Too short (minimum 8 characters).
+    • Missing uppercase letters.
+
+  [no uppercase]
+  Password : 'alllower1!'
+  Result   : INSECURE
+    • Missing uppercase letters.
+
+  [no lowercase]
+  Password : 'ALLUPPER1!'
+  Result   : INSECURE
+    • Missing lowercase letters.
+
+  [no digits]
+  Password : 'NoDigits!'
+  Result   : INSECURE
+    • Missing digits.
+
+  [no special chars]
+  Password : 'NoSpecial1A'
+  Result   : INSECURE
+    • Missing special characters.
+
+  [blacklisted word]
+  Password : 'password'
+  Result   : INSECURE
+    • Missing uppercase letters.
+    • Missing digits.
+    • Missing special characters.
+    • Password found in common-password blacklist.
+
+  [repeated chars (aaaaa)]
+  Password : 'aaaaaA1!'
+  Result   : INSECURE
+    • Contains predictable repeated pattern (e.g. 'aaaa' or '121212').
+
+  [repeating block (1212)]
+  Password : '121212Ab!'
+  Result   : INSECURE
+    • Contains predictable repeated pattern (e.g. 'aaaa' or '121212').
+
+  [SECURE – all criteria met]
+  Password : 'Str0ng!Pass'
+  Result   : SECURE
+
+  [SECURE – complex]
+  Password : 'Abc@1234XyZ!'
+  Result   : SECURE
+
+==============================================================
+  BONUS 1 – Rule-Based Dictionary Attack
+==============================================================
+
+==============================================================
+  BONUS 1 – Rule-Based Dictionary Attack
+==============================================================
+
+[Test 1] Target = 'Password'  (capitalised dictionary word)
+[+] Password FOUND (rules): 'Password' (base='password')  |  attempts=2  |  time=0.0003s
+
+[Test 2] Target = 'dragon2024!'  (suffix rule)
+[-] Password NOT found (rules).  |  attempts=250,000  |  time=0.0891s
+
+[Test 3] Target = 'p4ssw0rd'  (l33t speak of 'password')
+[-] Password NOT found (rules).  |  attempts=250,000  |  time=0.0774s
+
+[Test 4] Target = 'abc123'  (suffix '123' on 'abc')
+[+] Password FOUND (rules): 'abc123' (base='abc123')  |  attempts=326  |  time=0.0003s
+
+[Test 5] Target = 'notfound!'  (not findable by any rule)
+[-] Password NOT found (rules).  |  attempts=250,000  |  time=0.0708s
+
+==============================================================
+  BONUS 2 – Hashed Password Cracking
+==============================================================
+
+==============================================================
+  BONUS 2 – Hashed Password Cracking
+==============================================================
+
+[Dictionary + MD5]  plaintext='password'
+  Hash: 5f4dcc3b5aa765d61d8327deb882cf99
+[+] Password FOUND: 'password'  |  attempts=1  |  time=0.0002s
+
+[Dictionary + SHA256]  plaintext='dragon'
+  Hash: a9c43be948c5cabd56ef2bacffb77cdaa5eec49dd5eb0cc4129cf3eda5f0e74c
+[+] Password FOUND: 'dragon'  |  attempts=7  |  time=0.0001s
+
+[Dictionary + SHA1]  plaintext='abc123'
+  Hash: 6367c48dd193d56ea7b0baad25b19455e529f5ee
+[+] Password FOUND: 'abc123'  |  attempts=14  |  time=0.0001s
+
+[Brute-Force + MD5]  plaintext='z9'
+  Hash: 1fde6c364c9c1516fd4e14b266863cd6
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[+] Password FOUND: 'z9'  |  attempts=972  |  time=0.0022s  |  441,457/s
+
+[Brute-Force + SHA256]  plaintext='abc'
+  Hash: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+[*] Brute-force started | charset=36 chars | max_len=4
+[*] Trying length 1 …
+[*] Trying length 2 …
+[*] Trying length 3 …
+[+] Password FOUND: 'abc'  |  attempts=1,371  |  time=0.0019s  |  716,076/s
+
+==============================================================
+  ALL TESTS COMPLETE
+==============================================================
